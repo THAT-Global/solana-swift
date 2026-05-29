@@ -21,7 +21,7 @@ let package = Package(
         // pin secp256k1 (used by web3swift & solana-swift)
         .package(url: "https://github.com/21-DOT-DEV/swift-secp256k1.git", exact: "0.10.0"),
         // .package(url: "https://github.com/Boilertalk/secp256k1.swift.git", from: "0.1.0"),
-        .package(url: "https://github.com/bitmark-inc/tweetnacl-swiftwrap.git", from: "1.0.2"),
+        .package(url: "https://github.com/THAT-Global/tweetnacl-swiftwrap.git", branch: "feat/android-shared-core"),
         .package(url: "https://github.com/bigearsenal/task-retrying-swift.git", from: "2.0.0"),
 
         // Docs generator
