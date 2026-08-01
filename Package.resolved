@@ -39,10 +39,10 @@
     {
       "identity" : "tweetnacl-swiftwrap",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/bitmark-inc/tweetnacl-swiftwrap.git",
+      "location" : "https://github.com/THAT-Global/tweetnacl-swiftwrap.git",
       "state" : {
-        "revision" : "f8fd111642bf2336b11ef9ea828510693106e954",
-        "version" : "1.1.0"
+        "branch" : "develop",
+        "revision" : "c02845c4a1ac5ccf305faf31c10f3418445e4ff9"
       }
     }
   ],
